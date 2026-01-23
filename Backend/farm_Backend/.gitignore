@@ -32,6 +32,5 @@ build/
 ### VS Code ###
 .vscode/
 
-# Build log files (future-proof)
 build_log*.txt
 *.log

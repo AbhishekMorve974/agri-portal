@@ -19,5 +19,5 @@ public class FarmerProfile {
     private String farmType;
     private String soilType;
     private String irrigationType;
-    private Integer experienceYears;
+    private Integer ExperienceYears;
 }
